@@ -2,7 +2,7 @@
 - [Article: Java Framework Design](https://ac.els-cdn.com/S0167642305000900/1-s2.0-S0167642305000900-main.pdf?_tid=2fc7da94-0681-11e8-a851-00000aacb360&acdnat=1517401435_b0a603dd62df7cc862a946e8222b7c43)
 - [Building a Framework](https://www.quora.com/How-do-I-build-a-Java-framework-like-Spring-Core-for-example-I-want-to-build-a-framework-to-learn-Java-concepts-properly-and-implement-them)
 - [Artikel: A ”Framework” for Object Oriented Frameworks Design](http://www.cs.rug.nl/~alext/PAPERS/TOOLS99/fwk.pdf)
-- [Book: Framework Design Guidelines](https://www.amazon.com/Framework-Design-Guidelines-Conventions-Libraries/dp/0321545613)
+- [Book: Framework Design Guidelines](http://accorsi.net/docs/Framework%20Design%20Guidelines_%20Conventions%20-%20Krzysztof%20Cwalina.pdf)
 
 ## Notes
 ### Framework Structure
