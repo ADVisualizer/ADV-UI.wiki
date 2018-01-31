@@ -1,5 +1,6 @@
 # Java Framework Design
-[Article](https://ac.els-cdn.com/S0167642305000900/1-s2.0-S0167642305000900-main.pdf?_tid=2fc7da94-0681-11e8-a851-00000aacb360&acdnat=1517401435_b0a603dd62df7cc862a946e8222b7c43)
+- [Article](https://ac.els-cdn.com/S0167642305000900/1-s2.0-S0167642305000900-main.pdf?_tid=2fc7da94-0681-11e8-a851-00000aacb360&acdnat=1517401435_b0a603dd62df7cc862a946e8222b7c43)
+- [Building a Framework](https://www.quora.com/How-do-I-build-a-Java-framework-like-Spring-Core-for-example-I-want-to-build-a-framework-to-learn-Java-concepts-properly-and-implement-them)
 
 ## Notes
 * frozen spot to denote a common (or shared) aspect of the family
