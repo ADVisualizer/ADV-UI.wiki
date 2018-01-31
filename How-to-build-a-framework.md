@@ -47,7 +47,7 @@ During framework-based application development, users fall into four categories 
 * end user
    * uses the application
 
-### Rules of Thumb
+### Rules of Thumb
 * control visibility to keep published parts of the Framework small
 * use Interfaces
 * provide well-divined "hook points" that permit extensibility in places where you intend it to occur
