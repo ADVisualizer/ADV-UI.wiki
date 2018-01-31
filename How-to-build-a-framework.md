@@ -14,3 +14,20 @@
    * hot spot is realized in a framework as a hot spot subsystem
       * consists  of  an  abstract  base  class, concrete subclasses  of  that  base  class,  and perhaps other related classes
 * two principles for framework construction
+   * unification principle
+      * inheritance to implement hot spot subsystem
+      * template methods and hook methods in same abstract base class.
+      * hook methods are implemented in subclasses of the base class.
+   * separation principle
+      * delegation to implement hot spot subsystem 
+      * template methods in concrete context class
+      * hook methods in separate abstract class and implemented in its subclasses
+* useful patterns
+   * Template Method
+      * uses unification principle
+   * Strategy pattern
+      * uses separation principle
+* which principle to choose
+   * An application of a framework that uses the separation principle may execute slightly less efficiently than a unification-based framework, but separation may enable the application to adapt itself at runtime by merely changing object references 
+* inversion of control
+   * its template methods “call down” to the client-supplied hook methods
