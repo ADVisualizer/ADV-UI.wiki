@@ -4,6 +4,7 @@
 - [Artikel: A ”Framework” for Object Oriented Frameworks Design](http://www.cs.rug.nl/~alext/PAPERS/TOOLS99/fwk.pdf)
 
 ## Notes
+### Framework Structure
 * frozen spot to denote a common (or shared) aspect of the family
 * hot spot to denote a variable aspect of the family
 * frozen spots
@@ -33,3 +34,14 @@
    * An application of a framework that uses the separation principle may execute slightly less efficiently than a unification-based framework, but separation may enable the application to adapt itself at runtime by merely changing object references 
 * inversion of control
    * its template methods “call down” to the client-supplied hook methods
+
+### Roles
+During framework-based application development, users fall into four categories or roles:
+* framework developer
+   * build framework 'backbone'
+* component developer
+   * builds new components and integrates them in the framework
+* application developer
+   * assembles components into a custom application 
+* end user
+   * uses the application
