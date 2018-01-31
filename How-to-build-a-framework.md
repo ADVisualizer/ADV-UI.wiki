@@ -6,11 +6,11 @@
 * hot spot to denote a variable aspect of the family
 * frozen spots
    * set of abstract and concrete base classes that collaborate in some structure
-** common behaviour
-*** implemented by a fixed, concrete template method in a baseclass
+   * common behaviour
+      * implemented by a fixed, concrete template method in a baseclass
 * hot spots
-** represented by a group of abstract hook methods
-** template method calls a hook method to invoke a function that is specific to one family member
-** hot spot is realized in a framework as a hot spot subsystem
-*** consists  of  an  abstract  base  class, concrete subclasses  of  that  base  class,  and perhaps other related classes
+   * represented by a group of abstract hook methods
+   * template method calls a hook method to invoke a function that is specific to one family member
+   * hot spot is realized in a framework as a hot spot subsystem
+      * consists  of  an  abstract  base  class, concrete subclasses  of  that  base  class,  and perhaps other related classes
 * two principles for framework construction
