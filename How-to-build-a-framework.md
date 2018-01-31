@@ -5,7 +5,7 @@
 * frozen spot to denote a common (or shared) aspect of the family
 * hot spot to denote a variable aspect of the family
 * frozen spots
-** set of abstract and concrete base classes that collaborate in some structure
+   * set of abstract and concrete base classes that collaborate in some structure
 ** common behaviour
 *** implemented by a fixed, concrete template method in a baseclass
 * hot spots
