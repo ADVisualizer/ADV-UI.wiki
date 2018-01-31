@@ -1,0 +1,2 @@
+# Stakehodler Analyse
+Online Umfrage, was sich die Studenten die aktuelle AD2 besuchen, für Konzepte wünschen (was ist schwierig zu verstehen) und welche Probleme bei der Nutzung des GVS auftreten. Wie soll die clientseitige Software designed sein, damit diese einfacher zu nutzen ist? 
