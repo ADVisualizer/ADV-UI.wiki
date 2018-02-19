@@ -19,3 +19,4 @@ dependencies {
 
 # Links
 - [Multi-Repo](https://www.youtube.com/watch?v=klk2W02wJ0o)
+- [Doku Composite Builds](https://docs.gradle.org/current/userguide/composite_builds.html)
