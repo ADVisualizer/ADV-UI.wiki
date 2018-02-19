@@ -3,7 +3,7 @@
 **Lösung**: Gradle Modules mit eigenen src-folder und dependecies.
 
 # Exampels
-settings.gralde
+settings.gradle
 ```gradle
 rootProject.name = 'ADVisualizer'
 // if (file('module-graphs').exists()) {
