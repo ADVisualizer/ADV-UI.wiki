@@ -1,1 +1,2 @@
 - [Project Structure](https://stackoverflow.com/questions/24948397/javafx-project-structure)
+- [Modular JavaFX](https://bekwam.blogspot.ch/2015/02/dynamic-fx-application-modules-part-1.html)
