@@ -1,1 +1,3 @@
-- [Graphstram](http://graphstream-project.org/doc/Tutorials/Getting-Started/)
+- [Graphstream](http://graphstream-project.org/doc/Tutorials/Getting-Started/)
+- [JUNG: Java Universal Network/Graph Framework](http://jung.sourceforge.net/)
+- [FXGL: Game Library](https://github.com/AlmasB/FXGL)
