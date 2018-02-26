@@ -1,1 +1,3 @@
-[Design tips for Library APIs](https://staltz.com/api-design-tips-for-libraries.html)
+- [Design tips for Library APIs](https://staltz.com/api-design-tips-for-libraries.html)
+- [Best Practices for Code documentation](https://dzone.com/articles/best-practices-of-code-documentation-in-java)
+- [Tag Descriptions for JavaDoc Tags](https://docs.oracle.com/javase/8/docs/technotes/tools/windows/javadoc.html)
