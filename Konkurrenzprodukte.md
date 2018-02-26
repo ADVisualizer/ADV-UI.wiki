@@ -4,3 +4,5 @@
     - startet schnell, aber sicher weniger aufwändiges GUI als bei uns
 - [JUNG: Java Universal Network/Graph Framework](http://jung.sourceforge.net/)
 - [FXGL: Game Library](https://github.com/AlmasB/FXGL)
+- [algo-visualizer](http://algo-visualizer.jasonpark.me)
+- [visualgo](https://visualgo.net/en)
