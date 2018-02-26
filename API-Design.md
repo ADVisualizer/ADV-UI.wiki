@@ -2,6 +2,7 @@
 - [Design tips for Library APIs](https://staltz.com/api-design-tips-for-libraries.html)
 - [Best Practices for Code documentation](https://dzone.com/articles/best-practices-of-code-documentation-in-java)
 - [Tag Descriptions for JavaDoc Tags](https://docs.oracle.com/javase/8/docs/technotes/tools/windows/javadoc.html)
+-[Java Doc Style Guide](http://www.oracle.com/technetwork/java/javase/documentation/index-137868.html#styleguide)
 - [Golden Rules of Code Documentation](https://blog.jooq.org/2013/02/26/the-golden-rules-of-code-documentation/)
 
 
