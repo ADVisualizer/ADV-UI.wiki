@@ -1,0 +1,1 @@
+[Design tips for Library APIs](https://staltz.com/api-design-tips-for-libraries.html)
