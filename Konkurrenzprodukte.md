@@ -1,6 +1,7 @@
 - [Graphstream](http://graphstream-project.org/doc/Tutorials/Getting-Started/)
     - nur library files zum einbinden.
     - core umfasst minimales Swing-UI
+    - zusätzliches ui jar zum einbinden ist wohl ein swing ui
     - startet schnell, aber sicher weniger aufwändiges GUI als bei uns
 - [JUNG: Java Universal Network/Graph Framework](http://jung.sourceforge.net/)
 - [FXGL: Game Library](https://github.com/AlmasB/FXGL)
