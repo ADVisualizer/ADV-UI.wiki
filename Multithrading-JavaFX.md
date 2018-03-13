@@ -1,0 +1,2 @@
+- [Worker Threading](http://fxexperience.com/2011/07/worker-threading-in-javafx-2-0/)
+- [Oracle: Concurrency in JavaFX](https://docs.oracle.com/javafx/2/threads/jfxpub-threads.htm)
